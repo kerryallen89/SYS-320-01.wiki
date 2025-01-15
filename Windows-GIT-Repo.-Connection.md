@@ -29,6 +29,26 @@
 
 
 
+## **Troubleshooting**
+
+**git push didn't work initially**
+
+![{246BFE9D-C1A0-49D8-B511-01A91616A8A6}](https://github.com/user-attachments/assets/6851d299-809d-45ee-bae1-d3a305eac248)
+
+**so I tried performing git pull, which also performed an error**
+
+![{AEECC803-E604-4FF2-87BA-93B7047A25B6}](https://github.com/user-attachments/assets/7800498d-3492-426e-b60f-d7725b8ec49e)
+
+**so I tried "git pull --rebase"**
+
+![{3BCF44A5-E3C6-47F2-BBA8-113882EEBE99}](https://github.com/user-attachments/assets/42c13198-bead-4e69-967b-6c7a9db0f8c1)
+
+**then I cd'ed out of week1, and performed git push again and worked!**
+
+![{8D83CDFE-A889-44E5-9D76-989D47F5930A}](https://github.com/user-attachments/assets/28462fc3-8d10-4f3a-85a4-4feaf670d36e)
+
+
+
 
 
 
