@@ -31,6 +31,10 @@
 
 ![{F25CCA6F-B243-4101-A77E-6F12FA803499}](https://github.com/user-attachments/assets/de1d5889-bd65-4bf2-afc4-af6bae0d525d)
 
+### **Deliverable 1: Screenshot of the file under week1 in Github (Browser)
+
+![{34F8B5AD-F186-4DA7-8CC2-5E5FEB16B276}](https://github.com/user-attachments/assets/b9a5602e-1313-4ce8-bee6-3dff353a0f9a)
+
 
 ## **Troubleshooting**
 
