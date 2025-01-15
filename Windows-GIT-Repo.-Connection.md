@@ -24,6 +24,11 @@
 
 ![{A32F14B2-497D-434E-962A-88101B8BE081}](https://github.com/user-attachments/assets/dc682067-dea8-4f22-bfc6-3124a5089197)
 
+### **Going to base directory and out of week 1 to make a commit and push**
+![{60198153-CD28-41BB-A453-82307016FBD3}](https://github.com/user-attachments/assets/76f7b1f5-c0c8-4514-ac41-d484cdcd1db9)
+
+
+
 
 
 
