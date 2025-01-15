@@ -27,6 +27,9 @@
 ### **Going to base directory and out of week 1 to make a commit and push**
 ![{60198153-CD28-41BB-A453-82307016FBD3}](https://github.com/user-attachments/assets/76f7b1f5-c0c8-4514-ac41-d484cdcd1db9)
 
+### **performing git push**
+
+![{F25CCA6F-B243-4101-A77E-6F12FA803499}](https://github.com/user-attachments/assets/de1d5889-bd65-4bf2-afc4-af6bae0d525d)
 
 
 ## **Troubleshooting**
