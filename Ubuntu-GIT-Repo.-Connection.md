@@ -23,3 +23,6 @@ This was done by printing the key out into the terminal by using the command:
 
 ### **Deliverable-2: Screenshot of your file uploaded to GitHub (view through browser)**
 
+![image](https://github.com/user-attachments/assets/2cea2845-6f1f-4e06-b83f-68231d403443)
+
+
