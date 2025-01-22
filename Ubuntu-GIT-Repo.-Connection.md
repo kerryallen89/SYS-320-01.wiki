@@ -5,3 +5,21 @@
 This screenshot shows the successful key generation through Ubuntu Linux Terminal. For this generation, I created SSH keys with ed25519 algorithm using my email for my school.
 
 > school email blocked out for privacy reasons
+
+### Successfully adding Ubuntu Auth. Key to GitHub:
+
+![image](https://github.com/user-attachments/assets/8df0a6f4-4058-4605-8863-a1685845cdf7)
+
+This was done by printing the key out into the terminal by using the command:
+> cat /root/.ssh/id_ed25519.pub
+
+**Testing my SSH connection to GitHub:**
+
+![image](https://github.com/user-attachments/assets/788005d1-5d49-4d86-ae7e-a77e594ef5be)
+
+**Installing Git onto my Ubuntu Linux VM:**
+
+![image](https://github.com/user-attachments/assets/f0d226de-ab26-4522-a0d4-0dacdbbded9f)
+
+### **Deliverable-2: Screenshot of your file uploaded to GitHub (view through browser)**
+
