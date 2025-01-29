@@ -13,7 +13,7 @@
 
 ## **Git setup**
 
-### **Git add, git commit, adding identity, git commit, git push**\
+### **Git add, git commit, adding identity, git commit, git push**
 
 **git add**
 
