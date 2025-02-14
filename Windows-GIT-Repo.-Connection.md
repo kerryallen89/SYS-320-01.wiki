@@ -5,7 +5,7 @@
 ### **My Current Working Repo.**
 ![{9D694364-5DCE-4F57-98C4-ABD876B5B2A0}](https://github.com/user-attachments/assets/48a59455-32a5-4249-905d-ee7849e47289)
 
-### **Here is me creating the new directory "week1" and creating a powershell file named "firstfile.ps1"
+### **Here is me creating the new directory "week1" and creating a powershell file named "firstfile.ps1"**
 ![{E0F98CD7-A5F1-4CB7-82CA-43C1A0A0A149}](https://github.com/user-attachments/assets/0dcd2ced-d260-4214-8bac-94613ebae1c1)
 
 ### **Here is what is in "firstfile.ps1"**
