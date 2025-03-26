@@ -1,6 +1,6 @@
 ### Deliverable-1: Screenshot for successful key generation
 
-<img width="467" alt="ubuntu ssh key generation" src="https://github.com/user-attachments/assets/e80bf6e5-d94d-4a39-b84a-9be105bd80ab" />
+![{8F8915B3-6E75-4D80-B3C3-0AF7F19A7CC3}](https://github.com/user-attachments/assets/0f1bf804-c28e-448e-bc3a-6398ffe17c39)
 
 This screenshot shows the successful key generation through Ubuntu Linux Terminal. For this generation, I created SSH keys with ed25519 algorithm using my email for my school.
 
